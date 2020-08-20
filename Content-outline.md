@@ -7,7 +7,7 @@ Site sections:
 1. Developing
 1. Deploying
 
-## Going to production
+## Going to Production
 
 1. Tuning PostgreSQL
 1. Securing PostgreSQL
