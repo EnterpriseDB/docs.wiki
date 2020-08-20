@@ -24,7 +24,9 @@ Site sections:
 
 Are these structural or these tags that cross sections?
 
-1. Javascript (Nodejs)
+1. Javascript
+   1. NodeJS
+   1. Sequelize
 1. Python
 1. Language
 1. Java
