@@ -3,7 +3,8 @@ Site sections:
 ## Getting Started
 
 1. Installing
-2. Connecting
+1. Connecting
+1. Developing
 1. Deploying
 
 ## Going to production
