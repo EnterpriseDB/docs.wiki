@@ -5,6 +5,7 @@ Site sections:
 >  1. Installing
 >  2. Connecting
 > 1. Deploying
+
 2. Going to production
 > 1. Tuning PostgreSQL
 > 1. Securing PostgreSQL
