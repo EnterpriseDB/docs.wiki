@@ -19,3 +19,12 @@ Site sections:
    1. Terraform
 1. Disaster Recovery (DR)
 1. Performance Tuning
+
+## Languages
+
+Are these structural or these tags that cross sections?
+
+1. Javascript (Nodejs)
+1. Python
+1. Language
+1. Java
