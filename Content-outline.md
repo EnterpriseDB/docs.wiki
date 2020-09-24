@@ -20,6 +20,10 @@ Site sections (an architecture for organizing information as it is developed):
 
      Also a good home for guides on development-oriented usage of EDB-specific tooling.
 
+   - Concepts from other database systems
+
+     How to migrate or learn idiomatic Postgres when coming from Oracle, SQL Server, MySQL, Mongo...
+
    - Storing & Querying
 
      SQL guides and tutorials
@@ -46,7 +50,7 @@ Site sections (an architecture for organizing information as it is developed):
 
      Guides for debugging SQL behavior and performance, debugging stored procedures, extensions and PostgreSQL itself
 
-   - Versioning / Migrating
+   - Versioning / Schema Migration
 
      Guides and HOWTOs for versioning queries and schemas, with examples for each key language & platform *See section: Languages & Framework/Library Platforms*
 
