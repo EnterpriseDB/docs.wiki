@@ -2,17 +2,34 @@ Site sections (an architecture for organizing information as it is developed):
 
 ## Getting Started
 
+1. Planning
+
+   - Reference Architectures
+   - Sizing
+   - Platforms
+   - Availability & Reliability
+   - Monitoring
+   - Creating Checklists
+
 1. Installing
-   - Linux
-   - Windows
-   - MacOS
-   - Docker
+   - Platforms
+      - Linux
+      - Windows
+      - MacOS
+      - Docker
+   - Scripting
+   - Best Practices
 
-1. Connecting
+1. Configuration
 
-   Basic instructions + tutorials for each key language & library *See section: Languages & Framework/Library Platforms*
+   - Security
+   - Tuning
+   - High Availability / Failover
 
 1. Developing
+
+   - Connecting
+      Basic instructions + tutorials for each key language & library *See section: Languages & Framework/Library Platforms*
 
    - Tooling
 
@@ -54,31 +71,18 @@ Site sections (an architecture for organizing information as it is developed):
 
      Guides and HOWTOs for versioning queries and schemas, with examples for each key language & platform *See section: Languages & Framework/Library Platforms*
 
-## Going to Production
+1. Maintenance
 
-1. Tuning PostgreSQL
+   - Monitoring
+   - Tuning
+   - Patching
+   - Backup & Recovery
 
-   Guides and HOWTOs for planning, monitoring and optimizing systems
+1. Upgrades
 
-1. Securing PostgreSQL
-
-   Guides to auditing, designing and deploying security policies, identifying and managing roles, choosing and configuring identificaiton and authentication
-
-1. High Availability (HA)
-
-   Guides for defining, planning, configuring and monitoring HA systems
-
-1. Patching PostgreSQL
-
-   Guides for evaluating, planning, testing
-
-1. Deploying at scale 
-
-   Guides, tooling and examples for:
-
-   - Ansible
-   - Puppet
-   - Terraform
+   - Planning
+   - Checklists
+   - Best Practices
 
 1. Disaster Recovery (DR)
 
