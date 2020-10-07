@@ -1,3 +1,5 @@
+Here's the recommendation on what to cut down for MVP.
+
 ## Querying: 
 
 - CTEs
