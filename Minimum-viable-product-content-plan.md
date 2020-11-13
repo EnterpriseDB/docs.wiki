@@ -1,111 +1,35 @@
-Here's the recommendation on what to cut down for MVP.
+For the purpose of an MVP, the journey side of EDB Docs should be **complete enough to be useful** to someone who would follow along from getting started with PostgreSQL using Python and Django, moving through a development scenario, and introducing best practices for designing a production-ready app along the way.
 
-## Querying: 
+A detailed outline can be found in [[Content outline]]. For Python+Django, this will include topics in:
 
-- CTEs
+1. Introduction
+2. Installing
+    - [Windows](https://github.com/EnterpriseDB/docs/issues/49)
+    - [MacOS](https://github.com/EnterpriseDB/docs/issues/41)
+    - [Linux](https://github.com/EnterpriseDB/docs/issues/40)
+    - [Docker](https://github.com/EnterpriseDB/docs/issues/39)
+3. Configuring
+    - [Windows](https://github.com/EnterpriseDB/docs/issues/105)
+    - [Linux](https://github.com/EnterpriseDB/docs/issues/106)
+4. Connecting
+    - [Python - psycopg2](https://github.com/EnterpriseDB/docs/issues/131)
+    - [Python - Django](https://github.com/EnterpriseDB/docs/issues/132)
+5. Tooling
+    - [psql](https://github.com/EnterpriseDB/docs/issues/133)
+    - [pgadmin](https://github.com/EnterpriseDB/docs/issues/134)
+    - [django-admin](https://github.com/EnterpriseDB/docs/issues/135)
+6. Security
+    - [Least-privilege configuration for Django](https://github.com/EnterpriseDB/docs/issues/137)
+    - [ACLs (access control lists)](https://github.com/EnterpriseDB/docs/issues/107)
+7. Data modeling
+    - [Starting with Django models](https://github.com/EnterpriseDB/docs/issues/138)
+    - [Database-first design and Django](https://github.com/EnterpriseDB/docs/issues/139)
+    - [Views](https://github.com/EnterpriseDB/docs/issues/111)
+    - [Materialized views](https://github.com/EnterpriseDB/docs/issues/112)
+    - [pl/python functions](https://github.com/EnterpriseDB/docs/issues/136)
+9. Testing
+    - [Database testing in Django](https://github.com/EnterpriseDB/docs/issues/140)
+10. Further study: planning load, deployment, maintenance
 
-    **Path:** /building/sql/cte-common-table-expressions-in-postgres.mdx
-
-    **Audience:** new to SQL, new to Postgres
-
-    **Problem to be solved:** queries are becoming unweildy 
-    
-- Window functions
-
-    **Path:** /building/sql/window-functions.mdx
-
-    **Audience:** new to SQL, new to Postgres, data analysts 
-    
-    **Problem to be solved:** draw conclusions from large sets of data without exporting to dedicated analysis system
-
-    **Source material:**
-
-    - https://katacoda.com/enterprisedb/scenarios/window-functions-1
-    - https://katacoda.com/enterprisedb/scenarios/window-functions-2
-
-
-- pl/pgsql
-
-    **Path:** /building/procedural/pl-pgsql/
-
-    **Source material:**
-
-    - https://www.enterprisedb.com/postgres-tutorials/everything-you-need-know-about-postgres-stored-procedures-and-functions
-    - https://www.enterprisedb.com/postgres-tutorials/stored-procedures-postgresql-how-create-stored-procedure-and-invoke-it
-    - https://www.enterprisedb.com/postgres-tutorials/how-develop-user-defined-function-postgresql-stored-procedures
-    - https://www.enterprisedb.com/postgres-tutorials/10-examples-postgresql-stored-procedures
-    - https://www.enterprisedb.com/postgres-tutorials/how-declare-variables-plpgsql-stored-procedures
-    - https://www.enterprisedb.com/postgres-tutorials/how-work-control-structures-postgresql-stored-procedures-using-if-case-and-loop
-    - https://www.enterprisedb.com/postgres-tutorials/how-raise-errors-and-report-messages-within-stored-procedures-and-functions
-    - https://www.enterprisedb.com/postgres-tutorials/how-easily-convert-oracle-procedures-postgresql
-- pl/python 
-
-    **Path:** /building/procedural/pl-python/
-
-- anonymous functions
-
-    **Path:** /building/procedural/anonymous-functions-in-postgres.mdx
-
-    **Source material:**
-
-    - https://www.enterprisedb.com/postgres-tutorials/how-use-block-structure-write-anonymous-blocks-and-divide-larger-blocks-logical
-
-## Modelling: 
-
-- Views
-
-    **Path:** /building/sql/views-in-postgres.mdx
-
-    **Source material:**
-
-    - https://www.enterprisedb.com/postgres-tutorials/how-create-modify-delete-and-manage-views-postgresql
-    - https://www.enterprisedb.com/postgres-tutorials/how-create-and-refresh-data-materialized-views-postgresql
-    - https://www.enterprisedb.com/postgres-tutorials/using-materialized-views-and-foreign-data-wrappers-together
-- JSON/JSONB
-
-- FTS
-
-    **Source material:**
-
-    - https://www.enterprisedb.com/postgres-tutorials/indexing-documents-full-text-search-postgresql
-    - https://www.enterprisedb.com/postgres-tutorials/how-implement-faceted-search-django-and-postgresql
-
-- FDWs
-
-    **Source material:**
-
-    - https://www.enterprisedb.com/postgres-tutorials/using-foreign-data-wrappers-access-remote-postgresql-and-oracle-databases
-    - https://www.enterprisedb.com/postgres-tutorials/using-materialized-views-and-foreign-data-wrappers-together
-    - https://www.enterprisedb.com/blog/how-plan-queries-involving-foreign-postgresql-tables
-
-## Securing: 
-
-- auth & ACL concepts (build guide on Dave’s blog posts)
-
-    **Source material:**
-
-    - https://www.enterprisedb.com/blog/how-to-secure-postgresql-security-hardening-best-practices-checklist-tips-encryption-authentication-vulnerabilities
-
-- developing
-
-    **Source Material:**
-    
-    - https://www.youtube.com/watch?v=2Nhbk1lFLy4
-    - https://www.enterprisedb.com/postgres-tutorials/how-implement-column-and-row-level-security-postgresql
-    - https://stackoverflow.com/questions/41537825/restricted-postgresql-permissions-for-web-app
-    - https://www.2ndquadrant.com/en/blog/auditing-users-and-roles-in-postgresql/
-
-
-## Tuning: 
-
-- pg_stat_statements
-- auto_explain
-
-## Deploying: 
-
-... TBD (Vibhor etc)
-
-## High Availability: 
-
-... TBD (Vibhor etc)
+These are captured in Milestone #4, [PostgreSQL Journey MVP](https://github.com/EnterpriseDB/docs/milestone/4)
 
