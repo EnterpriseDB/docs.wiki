@@ -29,6 +29,7 @@ We're aiming for a late-December 2020 release of the platform, with imported EDB
   - BaRMan
   - pgBackRest (related: https://github.com/EnterpriseDB/docs/issues/147)
 - Which introductory or index pages need to be created or revised to fit within our navigation system?
+- Should schedule call w/ Serkan to review structure & redirect behavior once live
 - Need to add redirects for removed product Docs paths to try to regain SEO lost this summer (https://www.enterprisedb.com/edb-docs/d/edb-postgres-advanced-server/installation-getting-started/installation-guide/9.6/ etc)
 
 ## Search
