@@ -13,8 +13,9 @@ We strongly recommend Ubuntu 20.04 (Focal Fossa) or later; updating Python is an
 3. If running Ubuntu 19 or later, you'll already have a sufficiently new version of Python! If older Ubuntu, get Python 3.6 or higher.
 4. Install nvm 
    ```shell
-   wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.37.2/install.sh | bash - see https://github.com/nvm-sh/nvm
+   wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.37.2/install.sh | bash 
    ```
+   (see https://github.com/nvm-sh/nvm for details)
 5. **Close and reopen terminal**
 6. Change CWD to the location where you cloned the docs repo in step #2
     ```shell
