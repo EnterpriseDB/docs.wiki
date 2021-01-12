@@ -38,7 +38,7 @@ We strongly recommend Ubuntu 20.04 (Focal Fossa) or later; updating Python is an
     ```shell
     git submodule update --init
     ```
-12. Select sources: you can choose none, or many by typing the ID of the sources separated by commas when prompted. For example, `1d,1l1 to select EPAS and PEM
+12. Select sources: you can choose none, or many by typing the ID of the sources separated by commas when prompted. For example, `1d,1l` to select EPAS and PEM
     ```shell
     yarn config-sources
     ```
