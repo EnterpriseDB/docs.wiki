@@ -1,4 +1,4 @@
-# Merging a content PR
+
 1. Ensure `develop` is up to date: 
 ```
 git checkout develop
